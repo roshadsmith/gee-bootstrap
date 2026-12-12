@@ -1,0 +1,31 @@
+[
+ {
+  "app_version": "12",
+  "download_url": "https://geesports.pro/download-geesports/",
+  "telegram_url": "https://t.me/geesportsofficial",
+  "notice": "Restored feed \u2014 ads removed.",
+  "email": "test@gmail.com",
+  "web_url": "https://geesports.xyz/",
+  "start_ad": "false",
+  "start_ad_action": "",
+  "banner_ad": "false",
+  "banner_ad_action": "",
+  "external_ad_enabled": "false",
+  "external_ad_enbled": "false",
+  "tv_external_ad_enbled": "false",
+  "tv_external_ad_enabled": "false",
+  "external_ad_url": "",
+  "external_ad_url2": "",
+  "external_ad_repeat_after": "3",
+  "supportAd": "false",
+  "supportOpenTutorial": "false",
+  "supportWaitSeconds": "10",
+  "supportReopenHours": "12",
+  "interstitialEnabled": "0",
+  "update_change_log": "no",
+  "message": "",
+  "message_url": "",
+  "foot_live_url": "",
+  "cric_live_url": ""
+ }
+]

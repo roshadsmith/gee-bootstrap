@@ -1,0 +1,1 @@
+[{"cat": "Sports", "visible": true}, {"cat": "Football", "visible": true}, {"cat": "Cricket", "visible": true}]
